@@ -1,13 +1,16 @@
 # Fatema Tabassum Liza's — Portfolio
 
-Personal portfolio website for my research and engineering work in AI for software security, machine learning, program analysis, and data engineering.
+Personal portfolio website for my research and engineering work in AI for
+software security, reliable LLM systems, program analysis, representation-aware
+evaluation, machine learning, and data engineering.
 
 
 ## Sections
 - About
-- Research
-- Projects
-- Blog
+- Current Research
+- Publications
+- Selected Engineering Projects
+- Research Notes
 - Contact
 
 

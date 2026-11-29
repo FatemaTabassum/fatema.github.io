@@ -4,25 +4,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fatema Tabassum | ML/AI/Software Engineering Researcher</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet" />
+  <title>Fatema Tabassum Liza | AI Security Researcher</title>
+  <meta name="description" content="Fatema Tabassum Liza is a Ph.D. candidate researching reliable LLM systems, software vulnerability detection, program analysis, and representation-aware evaluation." />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="inner container">
       <a href="index.html" class="brand">
-        <div class="brand-mark"><span>FT</span></div>
-        <div class="brand-text">Fatema Tabassum</div>
+        <div class="brand-text">Fatema Tabassum Liza</div>
       </a>
 
       <nav class="nav">
         <a href="#about">About</a>
         <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
         <a href="#projects">Projects</a>
-        <a href="blog.html">Blog</a>
+        <a href="blog.html">Notes</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -34,27 +32,25 @@
         <div class="hero-copy glass">
           <div class="pill">
             <span class="dot"></span>
-            PhD Candidate • AI for Software Security • ML Engineer
+            Florida State University · Department of Computer Science
           </div>
 
-          <h1>
-            Building reliable AI systems for code, security, and real-world impact.
-          </h1>
+          <h1>Fatema Tabassum Liza</h1>
+
+          <p class="hero-role">Ph.D. Candidate in Computer Science</p>
 
           <p class="lead">
-          I am a PhD Candidate in Computer Science at Florida State University. 
-          My work focuses on machine learning for source code, including code 
-          representation learning, language models for code, and program-analysis-guided
-          reasoning. I apply these methods to software engineering and security problems,
-          especially source-code vulnerability detection in C/C++ programs. 
-          My broader interests include NLP for code, reliable AI systems, retrieval-augmented reasoning,
-          and data-driven software engineering.
+            My research examines the reliability of machine learning and language
+            models for source-code vulnerability detection. I study when models can
+            distinguish vulnerable C/C++ code from its patched version, and how
+            program-analysis evidence, benchmark artifacts, and representation
+            signals affect their decisions.
           </p>
 
           <div class="btn-row">
-            <a class="btn btn-primary" href="#projects">Explore Projects</a>
-            <a class="btn btn-secondary" href="blog.html">Read Blog</a>
-            <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+            <a class="btn btn-primary" href="#research">Current Research</a>
+            <a class="btn btn-secondary" href="#publications">Publications</a>
+            <a class="btn btn-secondary" href="assets/fatema-tabassum-cv.pdf" target="_blank">Download CV</a>
           </div>
 
           <!-- <div class="stat-row">
@@ -75,42 +71,34 @@
 
         <aside class="hero-side glass">
           <div class="profile-card">
-            <div class="profile-top">
-              <div class="avatar">FT</div>
-              <div>
-                <h3>Fatema Tabassum</h3>
-                <p>AI & ML Researcher • Software Security • ML Systems • MLOps</p>
-              </div>
-            </div>
+            <h3>Research interests</h3>
 
             <div class="tags">
               <span class="tag">LLMs for Code</span>
               <span class="tag">Vulnerability Detection</span>
-              <span class="tag">Deep Learning</span>
-              <span class="tag">NLP</span>
               <span class="tag">Program Analysis</span>
-              <span class="tag">Neuro-symbolic AI</span>
+              <span class="tag">Reliable AI</span>
+              <span class="tag">Representation Analysis</span>
+              <span class="tag">ML Systems</span>
             </div>
           </div>
 
           <div class="mini-panel">
             <h4>Current Focus</h4>
-            <p>
-              Designing trustworthy learning pipelines for source-code understanding,
-              vulnerability discovery, and security-aware reasoning.
-            </p>
-            <p>
-              Developing agent-based workflows that use LLM reasoning and tools to
-              identify and explain software vulnerabilities.
-            </p>
-            <p>
-              Investigating causal relationships in source code to improve the
-              reliability and interpretability of vulnerability detection models.
-            </p>
-            <p>
-              Studying the capabilities and limitations of ChatGPT compared with
-              CodeBERT-based vulnerability detection methods.
-            </p>
+            <div class="focus-list">
+              <div class="focus-item">
+                <strong>Evidence-guided vulnerability reasoning</strong>
+                <span>When does CPG evidence help an LLM separate vulnerable code from its patch?</span>
+              </div>
+              <div class="focus-item">
+                <strong>Benchmark reliability</strong>
+                <span>How do label-bearing artifacts affect vulnerability detection models?</span>
+              </div>
+              <div class="focus-item">
+                <strong>Representation-aware evaluation</strong>
+                <span>Can relational and perturbation signals reveal unreliable model decisions?</span>
+              </div>
+            </div>
           </div>
         </aside>
       </div>
@@ -122,10 +110,11 @@
           <div class="pill"><span class="dot"></span> About</div>
           <h2>Researcher mindset. Engineer execution.</h2>
           <p>
-              Before academia, I spent two years shipping production iOS software at an industry company —
-              real-time multiplayer systems, social networking apps, multi-threaded networking features.
-              That ground-level engineering shaped how I think about the problems Software Engineering can solve.
-  
+            I combine empirical software-security research with hands-on engineering.
+            Before academia, I spent two years building production iOS software,
+            including real-time multiplayer and social networking systems. That
+            experience continues to shape how I design reproducible, practical
+            research workflows.
           </p>
 
           <div class="bullet-list">
@@ -133,6 +122,77 @@
             <div class="bullet-item"><span></span>Co-author on adversarial robustness research published in Information Sciences (2026).</div>
             <div class="bullet-item"><span></span>Industry background in iOS development (Objective-C, SpriteKit) before transitioning to security research.</div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="research" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="pill"><span class="dot"></span> Current Research</div>
+            <h2>Three focused reliability questions.</h2>
+          </div>
+          <p class="section-note">Ongoing work · methods and claims evolve with the evidence</p>
+        </div>
+
+        <div class="research-grid">
+          <article class="project-card research-card glass">
+            <div class="card-kicker">
+              <span class="project-meta">Ph.D. Research</span>
+              <span class="status-label">Ongoing</span>
+            </div>
+            <h3>Security-Relevant Evidence for LLM Vulnerability Reasoning</h3>
+            <p>
+              Evaluating whether Joern Code Property Graph evidence improves LLM
+              judgments on matched vulnerable and patched C/C++ functions. The study
+              uses controlled evidence ablations and pair-level failure analysis to
+              distinguish evidence that is missing, ignored, or misleading.
+            </p>
+            <div class="tags">
+              <span class="tag">C/C++</span>
+              <span class="tag">Joern</span>
+              <span class="tag">CPG</span>
+              <span class="tag">LLM Evaluation</span>
+            </div>
+          </article>
+
+          <article class="project-card research-card glass">
+            <div class="card-kicker">
+              <span class="project-meta">Benchmark Reliability</span>
+              <span class="status-label">Ongoing</span>
+            </div>
+            <h3>Semantics-Preserving Code Anonymization</h3>
+            <p>
+              Auditing label leakage in C/C++ vulnerability benchmarks and developing
+              context-aware identifier anonymization that preserves scope, bindings,
+              security-relevant APIs, and vulnerable-versus-safe program behavior.
+            </p>
+            <div class="tags">
+              <span class="tag">Juliet</span>
+              <span class="tag">Code Transformation</span>
+              <span class="tag">Label Leakage</span>
+            </div>
+          </article>
+
+          <article class="project-card research-card glass">
+            <div class="card-kicker">
+              <span class="project-meta">Independent Research Track</span>
+              <span class="status-label status-exploratory">Exploratory</span>
+            </div>
+            <h3>Relational Perturbation Analysis for Vulnerability Detection</h3>
+            <p>
+              Testing whether paired relational signals and representation
+              perturbations reveal reliability information that static probes miss.
+              This is a bounded study built around one testable hypothesis and
+              capacity-matched baselines.
+            </p>
+            <div class="tags">
+              <span class="tag">Representation Geometry</span>
+              <span class="tag">Mechanistic Interpretability</span>
+              <span class="tag">Reliability Monitoring</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -153,10 +213,10 @@
               <h3>Ph.D. Candidate in Computer Science</h3>
               <p class="timeline-org">Florida State University, Tallahassee, FL</p>
               <p>
-                Researching deep-learning and LLM-based approaches for automated
-                vulnerability detection in C/C++ code. Current work develops a
-                hybrid neuro-symbolic system integrating LLMs, LangChain agents,
-                and Answer Set Programming.
+                Researching reliable LLM-based vulnerability detection for C/C++.
+                Current work studies how program-analysis evidence, benchmark
+                artifacts, and representation behavior affect model decisions on
+                vulnerable code and its patched version.
               </p>
             </div>
           </article>
@@ -196,43 +256,12 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <div class="pill"><span class="dot"></span> Featured Projects</div>
-            <h2>Independent and research-driven projects.</h2>
+            <div class="pill"><span class="dot"></span> Selected Engineering Projects</div>
+            <h2>Systems I have built and tested.</h2>
           </div>
-
         </div>
 
         <div class="project-grid">
-          <article class="project-card glass">
-            <span class="project-meta">Security + NLP</span>
-            <h3>CodeBERT Vulnerability Detection</h3>
-            <p>
-              A project exploring transformer-based representations for identifying
-              vulnerabilities in source code, with emphasis on evaluation quality and explainability.
-            </p>
-          </article>
-
-          <article class="project-card glass">
-            <span class="project-meta">Research Data</span>
-            <h3>Juliet Dataset Analysis</h3>
-            <p>
-              A workflow for analyzing vulnerability benchmarks and preparing data
-              for model training, slicing, and inspection.
-            </p>
-          </article>
-
-          <article class="project-card glass">
-            <span class="project-meta">Data Engineering</span>
-            <h3>ETL & Analytics Pipelines</h3>
-            <p>
-              Hands-on tutorial-oriented data engineering work involving schema design, SQL querying,
-              ETL workflows, RAG workflows and analytics-minded processing.
-            </p>
-            <div class="link-row">
-              <a href="https://github.com/FatemaTabassum/AI_ML_Data_Engineering.git">GitHub ↗</a>
-            </div>
-          </article>
-
           <article class="project-card glass">
             <span class="project-meta">NLP + MLOps</span>
             <h3>BERT Sentiment Analysis</h3>
@@ -248,14 +277,13 @@
               <span class="tag">W&B</span>
             </div>
             <div class="link-row">
-              <a href="https://github.com/FatemaTabassum/bert-sentiment-analysis" target="_blank">GitHub ↗</a>
+              <a href="https://github.com/FatemaTabassum/bert-sentiment-analysis" target="_blank">GitHub</a>
             </div>
           </article>
 
-            
-            <article class="project-card glass">
+          <article class="project-card glass">
             <span class="project-meta">Data Engineering + ML</span>
-            <h3>MongoDB Schema Design -- MovieLens ML Pipeline</h3>
+            <h3>MongoDB MovieLens ML Pipeline</h3>
             <p>
               End-to-end ML data pipeline using MovieLens: CSV ingestion, referenced MongoDB schema design,
               aggregation-based feature engineering, reproducible feature export, and a RandomForest baseline.
@@ -267,17 +295,17 @@
               <span class="tag">Feature Engineering</span>
             </div>
             <div class="link-row">
-              <a href="https://github.com/FatemaTabassum/MongoDB-ml-pipeline.git" target="_blank">GitHub ↗</a>
+              <a href="https://github.com/FatemaTabassum/MongoDB-ml-pipeline.git" target="_blank">GitHub</a>
             </div>
           </article>
 
-
-            <article class="project-card glass">
-            <span class="project-meta">Ludu Game</span>
-            <h3>LAN-Based Multiplayer Ludu Game (C++ | OpenGL | Socket Programming)</h3>
+          <article class="project-card glass">
+            <span class="project-meta">Systems + Networking</span>
+            <h3>LAN Multiplayer Ludu Game</h3>
             <p>
-              A real-time 2-player multiplayer Ludu game built in C++ using OpenGL for graphics and TCP socket programming for LAN-based communication.
-              This project demonstrates concurrent networking and graphical rendering.
+              A real-time two-player game built in C++ with OpenGL and TCP sockets,
+              combining graphical rendering, client-server state synchronization,
+              and concurrent network communication.
             </p>
             <div class="tags" style="margin: 0.5rem 0;">
               <span class="tag">Game Development</span>
@@ -286,25 +314,21 @@
               <span class="tag">TCP Socket Programming</span>
             </div>
             <div class="link-row">
-              <a href="https://github.com/FatemaTabassum/LuduGame.git" target="_blank">GitHub ↗</a>
+              <a href="https://github.com/FatemaTabassum/LuduGame.git" target="_blank">GitHub</a>
             </div>
           </article>
-            
-
-
-            
         </div>
       </div>
     </section>
 
-    <section id="research" class="section">
+    <section id="publications" class="section">
       <div class="container">
         <div class="section-header">
           <div>
             <div class="pill"><span class="dot"></span> Publications</div>
             <h2>Research output</h2>
           </div>
-          <a class="btn btn-secondary" href="https://scholar.google.com/citations?user=2OFvXcMAAAAJ" target="_blank">Google Scholar ↗</a>
+          <a class="btn btn-secondary" href="https://scholar.google.com/citations?user=2OFvXcMAAAAJ" target="_blank">Google Scholar</a>
         </div>
 
         <div class="pub-featured">
@@ -318,8 +342,7 @@
               <span class="tag">Security</span>
             </div>
             <div class="link-row">
-              <a href="https://scholar.google.com/citations?user=2OFvXcMAAAAJ" target="_blank">Scholar ↗</a>
-              <span class="pub-cite">10 citations</span>
+              <a href="https://scholar.google.com/citations?user=2OFvXcMAAAAJ" target="_blank">Scholar</a>
             </div>
           </article>
 
@@ -333,8 +356,7 @@
               <span class="tag">ML</span>
             </div>
             <div class="link-row">
-              <a href="https://arxiv.org/abs/2509.15614" target="_blank">arXiv ↗</a>
-              <span class="pub-cite">2 citations</span>
+              <a href="https://arxiv.org/abs/2509.15614" target="_blank">arXiv</a>
             </div>
           </article>
         </div>
@@ -345,37 +367,37 @@
             <li class="pub-item">
               <div class="pub-title">Adversarial Attacks on Large Language Models Using Regularized Relaxation</div>
               <div class="pub-authors">SJ Chacko, S Biswas, CM Islam, FT Liza, X Liu</div>
-              <div class="pub-venue"><span class="pub-venue-tag">Journal</span> Information Sciences, 2026 &nbsp;·&nbsp; 10 citations</div>
+              <div class="pub-venue"><span class="pub-venue-tag">Journal</span> Information Sciences, 2026</div>
             </li>
             <li class="pub-item">
               <div class="pub-title">Efficient Extractive Text Summarization for Online News Articles Using Machine Learning</div>
               <div class="pub-authors">S Biswas, M Biswas, A Mandal, FT Liza, J Sarker</div>
-              <div class="pub-venue"><span class="pub-venue-tag">Preprint</span> arXiv:2509.15614, 2025 &nbsp;·&nbsp; 2 citations</div>
+              <div class="pub-venue"><span class="pub-venue-tag">Preprint</span> arXiv:2509.15614, 2025</div>
             </li>
             <li class="pub-item">
               <div class="pub-title">Predicting Chronic Kidney Disease Using Machine Learning Algorithms</div>
               <div class="pub-authors">A Farjana, FT Liza, PP Pandit, MC Das, M Hasan, F Tabassum, et al.</div>
-              <div class="pub-venue"><span class="pub-venue-tag">Conference</span> IEEE CCWC, 2023 &nbsp;·&nbsp; 90 citations</div>
+              <div class="pub-venue"><span class="pub-venue-tag">Conference</span> IEEE CCWC, 2023</div>
             </li>
             <li class="pub-item">
               <div class="pub-title">A Comparative Study of Machine Learning Approaches for Heart Stroke Prediction</div>
               <div class="pub-authors">MC Das, FT Liza, PP Pandit, F Tabassum, M Al Mamun, S Bhattacharjee, et al.</div>
-              <div class="pub-venue"><span class="pub-venue-tag">Conference</span> SMARTCOM, 2023 &nbsp;·&nbsp; 33 citations</div>
+              <div class="pub-venue"><span class="pub-venue-tag">Conference</span> SMARTCOM, 2023</div>
             </li>
             <li class="pub-item">
               <div class="pub-title">Machine Learning-Based Relative Performance Analysis for Breast Cancer Prediction</div>
               <div class="pub-authors">FT Liza, MC Das, PP Pandit, A Farjana, AM Islam, F Tabassum</div>
-              <div class="pub-venue"><span class="pub-venue-tag">Conference</span> IEEE AIIoT, 2023 &nbsp;·&nbsp; 24 citations</div>
+              <div class="pub-venue"><span class="pub-venue-tag">Conference</span> IEEE AIIoT, 2023</div>
             </li>
             <li class="pub-item">
               <div class="pub-title">SARS CovidAID: Automatic Detection of SARS CoV-19 Cases from CT Scan Images</div>
               <div class="pub-authors">A Farjana, FT Liza, M Al Mamun, MC Das, MM Hasan</div>
-              <div class="pub-venue"><span class="pub-venue-tag">Conference</span> SMARTCOM, 2023 &nbsp;·&nbsp; 13 citations</div>
+              <div class="pub-venue"><span class="pub-venue-tag">Conference</span> SMARTCOM, 2023</div>
             </li>
             <li class="pub-item">
               <div class="pub-title">Achieving the Performance of Global Adaptive Routing Using Local Information on Dragonfly Through Deep Learning</div>
               <div class="pub-authors">RS Chaulagain, FT Liza, S Chunduri, X Yuan, M Lang</div>
-              <div class="pub-venue"><span class="pub-venue-tag">Poster</span> ACM/IEEE SC, 2020 &nbsp;·&nbsp; 12 citations</div>
+              <div class="pub-venue"><span class="pub-venue-tag">Poster</span> ACM/IEEE SC, 2020</div>
             </li>
           </ol>
         </div>
@@ -401,7 +423,7 @@
               and why careful reading of axes, scales, and sources matters.
             </p>
             <div class="link-row">
-              <a href="post1.html">Read article ↗</a>
+              <a href="blogs_post/post1.html">Read article</a>
             </div>
           </article>
 
@@ -436,6 +458,10 @@
               <small>LeetCode</small>
               <div><a href="https://leetcode.com/u/fatemaLiza/" target="_blank">leetcode.com/u/fatemaLiza</a></div>
             </div>
+            <div class="contact-item">
+              <small>Curriculum Vitae</small>
+              <div><a href="assets/fatema-tabassum-cv.pdf" target="_blank">Download CV (PDF)</a></div>
+            </div>
           </div>
         </div>
       </div>
@@ -444,7 +470,7 @@
 
   <footer class="footer">
     <div class="container footer-panel glass">
-      <div>© 2026 Fatema Tabassum</div>
+      <div>© 2026 Fatema Tabassum Liza</div>
     </div>
   </footer>
 </body>
